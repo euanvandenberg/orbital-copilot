@@ -1,0 +1,9 @@
+1. Decided to use FastAPI as a widely used sensible default. Installed with "[standard]" dependency group extra to include Uvicorn web server.
+2. Using httpx as my http client. Again sensible default for the asynchronous FastAPI.
+3. Split distinct functionality into separate functions.
+4. Extract unique report ids so I don't call twice for them.
+5. Add "reportMissing" parameter to objects when 404 returned for report (which will be checked on when calculating usage).
+6. Building new usage items as oppose to mutating the original objects as different contracts.
+7. Breaking credit usage calculating into separate functions for reusability.
+8. Amended reports list type to a dictionary for easier retrieval.
+9. Convert to lowercase once then pass in lowercase to calculation functions.
